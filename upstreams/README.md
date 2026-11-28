@@ -14,7 +14,7 @@
 
 ## 两本主教材
 
-- [OSTEP 免费章节](https://pages.cs.wisc.edu/~remzi/OSTEP/)：按周指定主题选读，链接原文，不把整本书复制到仓库。
+- OSTEP 免费章节：[英文目录](https://pages.cs.wisc.edu/~remzi/OSTEP/) / [作者网站的中文版分章 PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/)。按周指定主题选读；中文版可直接在线阅读，链接原文，不把整本书复制到仓库。中英文版本的内容、章节编号和页码可能不同，按章名与主题核对。
 - [DDIA](https://dataintensive.net/)：章节号按第一版。第 1 章负载与性能，第 3 章存储引擎，第 5 章复制，第 6 章分片，第 7 章事务，第 8 章分布式故障，第 9 章一致性与共识。
 
 ## 关键论文与官方设计文档

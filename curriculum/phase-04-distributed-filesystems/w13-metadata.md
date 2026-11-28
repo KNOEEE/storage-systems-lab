@@ -15,7 +15,7 @@ status: planned
 
 - [GFS 论文](https://research.google/pubs/the-google-file-system/)：设计假设、整体架构、元数据与客户端交互。
 - [HDFS Architecture](https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html)：NameNode、DataNode、块与客户端职责。
-- 回顾 OSTEP 的 Files and Directories。记录 GFS 与 HDFS 的设计对应和差异，不能直接套用细节。
+- 回顾 OSTEP 第 39 章：文件和目录（[英文：Files and Directories](https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf) / [中文 PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/39.pdf)）。记录 GFS 与 HDFS 的设计对应和差异，不能直接套用细节。
 
 ## 目标源码（1 小时）
 

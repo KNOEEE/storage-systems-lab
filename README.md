@@ -72,7 +72,7 @@ artifacts/     本地数据库、trace 等生成物，默认不提交
 
 ## 材料与范围
 
-- [OSTEP](https://pages.cs.wisc.edu/~remzi/OSTEP/)：本机 I/O、文件系统和持久化，选读第 36、39、40、42 章等对应主题。
+- OSTEP：[英文目录](https://pages.cs.wisc.edu/~remzi/OSTEP/) / [中文版分章 PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/)（作者网站）。本机 I/O、文件系统和持久化，选读第 36、39、40、42 章等对应主题；对应周页提供中英文直达链接。
 - [DDIA](https://dataintensive.net/)：存储引擎、复制、分片、事务与一致性。本课程章节号统一采用**第一版**；其他版本按主题定位。
 - [MIT 6.5840](https://pdos.csail.mit.edu/6.824/)：只补对应讲义与论文，不额外要求完成整门课。
 - 上游项目与原始论文入口统一见 [upstreams](upstreams/README.md)；开始源码实验前填写 [版本记录](upstreams/repos.yaml)。
