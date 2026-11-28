@@ -14,7 +14,7 @@ status: planned
 ## 理论与设计（1.5 小时）
 
 - DDIA 第一版第 3 章：B-tree、索引与页更新；只读与页式组织有关的部分。
-- OSTEP：File System Implementation，选读 inode、数据块与目录布局。
+- OSTEP 第 40 章：文件系统实现（[英文：File System Implementation](https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf) / [中文 PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/40.pdf)），选读 inode、数据块与目录布局。
 - [SQLite 架构](https://sqlite.org/arch.html)中的 B-tree 与 Pager。先预测：创建索引后，文件大小和页数会怎样变化？
 
 ## 目标源码（1 小时）

@@ -34,10 +34,12 @@ status: planned
 
 ## 理论与设计阅读：带着预测去读
 
-1. [OSTEP 第 36 章：I/O Devices](https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf)：重点理解 OS、驱动和设备的位置，建立层次图。
-2. [OSTEP 第 39 章：Files and Directories](https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf)：选读打开/读写、偏移与同步相关内容。记录 `write` 与同步请求之间的差别，不要求本周通读整章。
+1. OSTEP 第 36 章：I/O 设备（[英文：I/O Devices](https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf) / [中文 PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/36.pdf)）：重点理解 OS、驱动和设备的位置，建立层次图。
+2. OSTEP 第 39 章：文件和目录（[英文：Files and Directories](https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf) / [中文 PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/39.pdf)）：选读打开/读写、偏移与同步相关内容。记录 `write` 与同步请求之间的差别，不要求本周通读整章。
 3. [SQLite Architecture](https://sqlite.org/arch.html)：只读 B-Tree、Page Cache、OS Interface 三节，找到 Pager 与 VFS 的职责。
 4. [VFS](https://sqlite.org/vfs.html) 与 [sqlite3_io_methods](https://sqlite.org/c3ref/io_methods.html)：只看 `xWrite`、`xSync` 的接口含义。
+
+中文 PDF 来自作者网站，可先读中文，再对照英文术语。中英文版本的内容和页码可能不同，按章名与主题定位。
 
 先在笔记中写下三个预测：哪些文件会被打开？数据库写入前后可能出现哪些调用？哪些步骤仅靠 strace 无法直接看到？完整原子提交的推导放在 W03；本周先识别层与接口。
 

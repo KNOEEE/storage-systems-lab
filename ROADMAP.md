@@ -6,11 +6,13 @@
 
 围绕同一个问题完成 **原理阅读 → 设计与源码 → 实验 → 闭卷解释**。两本主教材按主题选读：OSTEP 负责本机 I/O 和持久化，DDIA 负责存储引擎与分布式系统。下表 DDIA 章节均按**第一版**标注，其他版本按章节主题对应。
 
+OSTEP 可对照阅读[英文目录](https://pages.cs.wisc.edu/~remzi/OSTEP/)与[作者网站的中文版分章 PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/)。中英文版本的内容、章节编号和页码可能不同，按章名与主题核对。
+
 | 周次与核心问题 | 理论与设计 | 对应实现 | 验证与交付 |
 |---|---|---|---|
-| [W01：一次写入经过哪里？](curriculum/phase-01-local-storage/w01-write-path.md) | OSTEP：I/O 设备、文件与目录 | SQLite OS Interface | 跟踪系统调用，画应用—缓存—文件系统—设备路径 |
-| [W02：文件里如何找到记录？](curriculum/phase-01-local-storage/w02-pages-and-btree.md) | DDIA 第 3 章 B-tree；OSTEP 文件系统布局 | SQLite B-tree / Pager | 对比页数、文件大小与索引布局 |
-| [W03：修改到一半崩溃怎么办？](curriculum/phase-01-local-storage/w03-crash-recovery.md) | OSTEP 崩溃一致性；SQLite Atomic Commit | SQLite Pager / rollback journal | 在事务边界终止进程，检查恢复与完整性 |
+| [W01：一次写入经过哪里？](curriculum/phase-01-local-storage/w01-write-path.md) | OSTEP 第 36 章 I/O 设备（[英文](https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf) / [中文](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/36.pdf)）、第 39 章文件和目录（[英文](https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf) / [中文](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/39.pdf)） | SQLite OS Interface | 跟踪系统调用，画应用—缓存—文件系统—设备路径 |
+| [W02：文件里如何找到记录？](curriculum/phase-01-local-storage/w02-pages-and-btree.md) | DDIA 第 3 章 B-tree；OSTEP 第 40 章文件系统实现（[英文](https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf) / [中文](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/40.pdf)） | SQLite B-tree / Pager | 对比页数、文件大小与索引布局 |
+| [W03：修改到一半崩溃怎么办？](curriculum/phase-01-local-storage/w03-crash-recovery.md) | OSTEP 第 42 章崩溃一致性（[英文](https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf) / [中文](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/42.pdf)）；SQLite Atomic Commit | SQLite Pager / rollback journal | 在事务边界终止进程，检查恢复与完整性 |
 | [W04：提交与 checkpoint 有何不同？](curriculum/phase-01-local-storage/w04-wal-checkpoint.md) | DDIA 第 7 章原子性与隔离性；SQLite WAL | SQLite WAL / checkpoint | 两连接读写，观察长读事务和 checkpoint |
 | [W05：为什么需要 LSM？](curriculum/phase-02-storage-engines/w05-lsm-write-path.md) | DDIA 第 3 章 SSTable / LSM | RocksDB WAL / MemTable | 跑通 Put/Get/Delete，对照 SQLite 写路径 |
 | [W06：多份数据中如何找到键？](curriculum/phase-02-storage-engines/w06-read-path.md) | DDIA 第 3 章索引；Bloom Filter | RocksDB 读路径 / Block Cache | 对比命中、不存在键及缓存统计 |

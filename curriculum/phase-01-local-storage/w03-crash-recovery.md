@@ -13,7 +13,7 @@ SQLite 修改多个页时，怎样在异常退出后避免留下半笔事务？�
 
 ## 理论与设计（1.5 小时）
 
-- OSTEP：Crash Consistency: FSCK and Journaling，选读日志与写入顺序。
+- OSTEP 第 42 章：崩溃一致性：FSCK 和日志（[英文：Crash Consistency: FSCK and Journaling](https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf) / [中文 PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/42.pdf)），选读日志与写入顺序。
 - DDIA 第一版第 7 章：原子性与持久性定义。
 - [SQLite Atomic Commit](https://sqlite.org/atomiccommit.html)：硬件假设、单文件提交与恢复。先画 rollback journal 模式的预期顺序。
 

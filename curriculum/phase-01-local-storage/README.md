@@ -21,6 +21,10 @@
 
 ## 主要资料
 
-- [OSTEP](https://pages.cs.wisc.edu/~remzi/OSTEP/)：I/O Devices、Files and Directories、File System Implementation、Crash Consistency。
+- OSTEP：[英文目录](https://pages.cs.wisc.edu/~remzi/OSTEP/) / [中文版分章 PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/)（作者网站）。本阶段对应以下四章：
+  - 第 36 章 I/O 设备（[英文](https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf) / [中文](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/36.pdf)）。
+  - 第 39 章文件和目录（[英文](https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf) / [中文](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/39.pdf)）。
+  - 第 40 章文件系统实现（[英文](https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf) / [中文](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/40.pdf)）。
+  - 第 42 章崩溃一致性：FSCK 和日志（[英文](https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf) / [中文](https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/42.pdf)）。
 - DDIA 第一版第 3 章 B-tree，第 7 章原子性与隔离性。
 - [SQLite Architecture](https://sqlite.org/arch.html)、[Atomic Commit](https://sqlite.org/atomiccommit.html)、[WAL](https://sqlite.org/wal.html)。
